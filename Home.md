@@ -13,7 +13,7 @@
 ### Nomenclatura Repositorios
 |Tipo de Repositorio| nomenclatura|
 |-------------------|-------------|
-|Pipelines Reusables|sa-pipelines|
+|Pipelines Reusables|sa-pipeline|
 |Frontend web|sa-front-web|
 |Frontend movil|sa-front-movil|
 |Micro Servicio Python|sa-ms-py-[Nombre MS]|
