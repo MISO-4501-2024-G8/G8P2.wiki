@@ -10,6 +10,13 @@
 |Andrés Eduardo Cárdenas Jaramillo |a.cardenasj@uniandes.edu.co|acardenasj|
 |Juan Sebastián Sánchez López |js.sanchezl12@uniandes.edu.co|jsanchezl12|
 
+### Gitflow
+|Rama|Descripcion|
+|----|-----------|
+|main| Rama de produccion|
+|dev| Rama de desarrollo|
+|feature/[nombre caracteristico]| Rama de nuevo feature|
+
 ### Nomenclatura Repositorios
 |Tipo de Repositorio| nomenclatura|
 |-------------------|-------------|
