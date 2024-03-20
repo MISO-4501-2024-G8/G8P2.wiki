@@ -14,7 +14,7 @@
 |Rama|Descripcion|
 |----|-----------|
 |main| Rama de produccion|
-|dev| Rama de desarrollo|
+|qa| Rama de desarrollo|
 |feature/[nombre caracteristico]| Rama de nuevo feature|
 
 ### Nomenclatura Repositorios
