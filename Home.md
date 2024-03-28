@@ -38,7 +38,7 @@
 |sa-ms-py-calendar-mngr| Back | Micro servicio desarrollado en python para el manejo de fechas y funcionamiento del calendario | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-calendar-mngr) | [URL](lb-ms-py-calendar-mngr-1269308635.us-east-1.elb.amazonaws.com) |
 |sa-ms-js-plan-mngr| Back |Microservicio desarrollado en javascript para el manejo de planes| [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-plan-mngr) | |
 |sa-ms-py-training-mngr| Back | Microservicio desarrollado en python para el manejo del Plan Entrenamiento, Rutina de Alimentación y Rutina de Descanso y Definición situación critica | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-training-mngr) | |
-| sa-ms-py-event-mngr| Back | Microservicio desarrollado en python para el manejo de Eventos | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-event-mngr) | [ |
+| sa-ms-py-event-mngr| Back | Microservicio desarrollado en python para el manejo de Eventos | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-event-mngr) |  |
 | sa-ms-py-route-mngr | Back | Microservicio desarrollado en python para el manejo de Rutas | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-route-mngr) |  |
 |sa-ms-py-session-mngr | Back | Microservicio desarrollado en python para el manejo de Sesion Deportiva, Registro de datos en tiempo real, Cumplimiento de Objetivos | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-session-mngr) |  |
 |sa-ms-py-workout-mngr | Back | Microservicio desarrollado en Python para el manejo de Habitos Deportivos, Indicadores, Problemas Fisicos, Objetivos cumplidos, Indicadores de Salud | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-workout-mngr) |  |
