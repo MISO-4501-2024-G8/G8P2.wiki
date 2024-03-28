@@ -28,3 +28,9 @@
 
 <img width="1597" alt="image" src="https://github.com/MISO-4501-2024-G8/G8P2/assets/98674577/f8cff87b-6178-4639-b1aa-7a7888e13ca6">
 
+### Repositorios
+|Nombre|Tipo|Descripcion|Repositorio|URL Prod|
+|------|----|-----------|-----------|--------|
+|sa-front-movil| Front | Este repositorio contiene el desarrollo del front de movil| [LINK](https://github.com/MISO-4501-2024-G8/sa-front-movil) | NA |
+|sa-front-web| Front | Este repositorio contiene el desarrollo del front web | [LINK](https://github.com/MISO-4501-2024-G8/sa-front-web) | [URL](https://d1jiuccttec78g.cloudfront.net)
+
