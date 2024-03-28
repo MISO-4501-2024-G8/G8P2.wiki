@@ -34,14 +34,14 @@
 |sa-front-movil| Front | Este repositorio contiene el desarrollo del front de movil| [LINK](https://github.com/MISO-4501-2024-G8/sa-front-movil) | NA |
 |sa-front-web| Front | Este repositorio contiene el desarrollo del front web | [LINK](https://github.com/MISO-4501-2024-G8/sa-front-web) | [URL](https://d1jiuccttec78g.cloudfront.net)|
 |sa-ms-js-registerlogin | Back | Microservicio desarrollado en javascript para el registro, login, y manejo de la sesion del usuario | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-registerlogin)|[URL](lb-ms-js-registerlogin-725391049.us-east-1.elb.amazonaws.com)|
-|sa-ms-js-third-mngr| Back | Microservicio desarrollado en javascript para el manejo de Servicios de Terceros | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-third-mngr)|[URL]()|
+|sa-ms-js-third-mngr| Back | Microservicio desarrollado en javascript para el manejo de Servicios de Terceros | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-third-mngr)||
 |sa-ms-py-calendar-mngr| Back | Micro servicio desarrollado en python para el manejo de fechas y funcionamiento del calendario | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-calendar-mngr) | [URL](lb-ms-py-calendar-mngr-1269308635.us-east-1.elb.amazonaws.com) |
-|sa-ms-js-plan-mngr| Back |Microservicio desarrollado en javascript para el manejo de planes| [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-plan-mngr) | [URL]() |
-|sa-ms-py-training-mngr| Back | Microservicio desarrollado en python para el manejo del Plan Entrenamiento, Rutina de Alimentación y Rutina de Descanso y Definición situación critica | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-training-mngr) | [URL]() |
-| sa-ms-py-event-mngr| Back | Microservicio desarrollado en python para el manejo de Eventos | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-event-mngr) | [URL]() |
-| sa-ms-py-route-mngr | Back | Microservicio desarrollado en python para el manejo de Rutas | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-route-mngr) | [URL]() |
-|sa-ms-py-session-mngr | Back | Microservicio desarrollado en python para el manejo de Sesion Deportiva, Registro de datos en tiempo real, Cumplimiento de Objetivos | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-session-mngr) | [URL]() |
-|sa-ms-py-workout-mngr | Back | Microservicio desarrollado en Python para el manejo de Habitos Deportivos, Indicadores, Problemas Fisicos, Objetivos cumplidos, Indicadores de Salud | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-workout-mngr) | [URL]() |
-|sa-ms-js-trainer-mngr| Back | Microservicio desarrollado en javascript para el manejo del Manager de Entrenador y Deportologo | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-trainer-mngr) | [URL]() |
+|sa-ms-js-plan-mngr| Back |Microservicio desarrollado en javascript para el manejo de planes| [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-plan-mngr) | |
+|sa-ms-py-training-mngr| Back | Microservicio desarrollado en python para el manejo del Plan Entrenamiento, Rutina de Alimentación y Rutina de Descanso y Definición situación critica | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-training-mngr) | |
+| sa-ms-py-event-mngr| Back | Microservicio desarrollado en python para el manejo de Eventos | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-event-mngr) | [ |
+| sa-ms-py-route-mngr | Back | Microservicio desarrollado en python para el manejo de Rutas | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-route-mngr) |  |
+|sa-ms-py-session-mngr | Back | Microservicio desarrollado en python para el manejo de Sesion Deportiva, Registro de datos en tiempo real, Cumplimiento de Objetivos | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-session-mngr) |  |
+|sa-ms-py-workout-mngr | Back | Microservicio desarrollado en Python para el manejo de Habitos Deportivos, Indicadores, Problemas Fisicos, Objetivos cumplidos, Indicadores de Salud | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-workout-mngr) |  |
+|sa-ms-js-trainer-mngr| Back | Microservicio desarrollado en javascript para el manejo del Manager de Entrenador y Deportologo | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-trainer-mngr) |  |
 
 
