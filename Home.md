@@ -16,6 +16,35 @@
 |main| Rama de produccion|
 |qa| Rama de desarrollo|
 |feature/[nombre caracteristico]| Rama de nuevo feature|
+|fix/[nombre caracteristico]| Rama de arreglo de un bug|
+
+```mermaid
+graph TD;
+    subgraph Características-Features
+        A[Start] --> B[Crear rama feature/ABC]
+        B --> C[Realizar nueva caracteristica]
+        C --> D[Realizar PR a QA]
+        D --> E[Se ejecutan los requisitos para: dev-dependencies, test, sonar]
+        E --> F[Se mezcla el PR a QA]
+    end
+    subgraph Correcciones-Fix
+        G[Start] --> H[Crear rama fix/XYZ]
+        H --> I[Corregir bug]
+        I --> J[Realizar PR a QA]
+        J --> K[Se ejecutan los requisitos para: dev-dependencies, test, sonar]
+        K --> L[Se mezcla el PR a QA]
+    end
+    subgraph Desarrollo - QA
+        M[Start] --> N[Realizar PR a Main]
+        N --> O[Se ejecutan los requisitos para: dev-dependencies, test, sonar]
+        O --> P[Se mezcla el PR a Main]
+    end
+    subgraph Producción - Main
+        Q[Start] --> R[Se Reciben cambios en rama por push]
+        R --> S[Se Ejecuta el deploy hacia AWS ECS o S3]
+    end
+
+```
 
 ### Nomenclatura Repositorios
 |Tipo de Repositorio| nomenclatura|
