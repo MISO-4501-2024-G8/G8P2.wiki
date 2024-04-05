@@ -58,19 +58,20 @@ graph TD;
 <img width="1597" alt="image" src="https://github.com/MISO-4501-2024-G8/G8P2/assets/98674577/f8cff87b-6178-4639-b1aa-7a7888e13ca6">
 
 ### Repositorios
-|ID|Nombre|Tipo|Descripcion|Repositorio|URL Prod|
-|--|------|----|-----------|-----------|--------|
-|1|sa-front-movil| Front | Este repositorio contiene el desarrollo del front de movil| [LINK](https://github.com/MISO-4501-2024-G8/sa-front-movil) | NA |
-|2|sa-front-web| Front | Este repositorio contiene el desarrollo del front web | [LINK](https://github.com/MISO-4501-2024-G8/sa-front-web) | [URL](https://d1jiuccttec78g.cloudfront.net)|
-|3|sa-ms-js-registerlogin | Back | Microservicio desarrollado en javascript para el registro, login, y manejo de la sesion del usuario | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-registerlogin)|[URL](http://lb-ms-js-registerlogin-725391049.us-east-1.elb.amazonaws.com)|
-|4|sa-ms-js-third-mngr| Back | Microservicio desarrollado en javascript para el manejo de Servicios de Terceros | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-third-mngr)|[URL](http://lb-ms-js-third-mngr-953349898.us-east-1.elb.amazonaws.com/)|
-|5|sa-ms-py-calendar-mngr| Back | Micro servicio desarrollado en python para el manejo de fechas y funcionamiento del calendario | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-calendar-mngr) | [URL](http://lb-ms-py-calendar-mngr-1269308635.us-east-1.elb.amazonaws.com) |
-|6|sa-ms-js-plan-mngr| Back |Microservicio desarrollado en javascript para el manejo de planes| [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-plan-mngr) | [URL](http://lb-ms-js-plan-mngr-887624549.us-east-1.elb.amazonaws.com/) |
-|7|sa-ms-py-training-mngr| Back | Microservicio desarrollado en python para el manejo del Plan Entrenamiento, Rutina de Alimentación y Rutina de Descanso y Definición situación critica | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-training-mngr) | |
-|8| sa-ms-py-event-mngr| Back | Microservicio desarrollado en python para el manejo de Eventos | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-event-mngr) |  |
-|9| sa-ms-py-route-mngr | Back | Microservicio desarrollado en python para el manejo de Rutas | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-route-mngr) |  |
-|10|sa-ms-py-session-mngr | Back | Microservicio desarrollado en python para el manejo de Sesion Deportiva, Registro de datos en tiempo real, Cumplimiento de Objetivos | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-session-mngr) |  |
-|11|sa-ms-py-workout-mngr | Back | Microservicio desarrollado en Python para el manejo de Habitos Deportivos, Indicadores, Problemas Fisicos, Objetivos cumplidos, Indicadores de Salud | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-workout-mngr) |  |
-|12|sa-ms-js-trainer-mngr| Back | Microservicio desarrollado en javascript para el manejo del Manager de Entrenador y Deportologo | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-trainer-mngr) |  |
 
+|ID|Nombre|Repositorio|Sonar|Descripcion|Tipo|URL Prod|
+|--|------|----|-----------|-----------|--------|-----|
+|1|sa-front-movil| [LINK](https://github.com/MISO-4501-2024-G8/sa-front-movil) | |Este repositorio contiene el desarrollo del front de movil| Front | NA |
+|2|sa-front-web| [LINK](https://github.com/MISO-4501-2024-G8/sa-front-web)  | [SONAR LINK](https://sonarcloud.io/summary/overall?id=MISO-4501-2024-G8_sa-front-web) |Este repositorio contiene el desarrollo del front web | Front | [URL](https://d1jiuccttec78g.cloudfront.net)|
+|3|sa-ms-js-registerlogin | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-registerlogin) | [SONAR LINK](https://sonarcloud.io/summary/overall?id=MISO-4501-2024-G8_sa-ms-js-registerlogin) |Microservicio desarrollado en javascript para el registro, login, y manejo de la sesion del usuario | Back |[URL](http://lb-ms-js-registerlogin-725391049.us-east-1.elb.amazonaws.com)|
+|4|sa-ms-js-third-mngr| [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-third-mngr) | |Microservicio desarrollado en javascript para el manejo de Servicios de Terceros | Back |[URL](http://lb-ms-js-third-mngr-953349898.us-east-1.elb.amazonaws.com/)|
+|5|sa-ms-py-calendar-mngr| [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-calendar-mngr) | [SONAR LINK](https://sonarcloud.io/summary/overall?id=MISO-4501-2024-G8_sa-ms-py-calendar-mngr) |Micro servicio desarrollado en python para el manejo de fechas y funcionamiento del calendario | Back | [URL](http://lb-ms-py-calendar-mngr-1269308635.us-east-1.elb.amazonaws.com) |
+|6|sa-ms-js-plan-mngr| [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-plan-mngr) | |Microservicio desarrollado en javascript para el manejo de planes| Back | [URL](http://lb-ms-js-plan-mngr-887624549.us-east-1.elb.amazonaws.com/) |
+|7|sa-ms-py-training-mngr| [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-training-mngr) | | Microservicio desarrollado en python para el manejo del Plan Entrenamiento, Rutina de Alimentación y Rutina de Descanso y Definición situación critica | Back | |
+|8| sa-ms-py-event-mngr| [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-event-mngr) | |Microservicio desarrollado en python para el manejo de Eventos | Back |  |
+|9| sa-ms-py-route-mngr | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-route-mngr) | |Microservicio desarrollado en python para el manejo de Rutas | Back |  |
+|10|sa-ms-py-session-mngr | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-session-mngr) | | Microservicio desarrollado en python para el manejo de Sesion Deportiva, Registro de datos en tiempo real, Cumplimiento de Objetivos | Back |  |
+|11|sa-ms-py-workout-mngr | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-workout-mngr) | |Microservicio desarrollado en Python para el manejo de Habitos Deportivos, Indicadores, Problemas Fisicos, Objetivos cumplidos, Indicadores de Salud | Back |  |
+|12|sa-ms-js-trainer-mngr| [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-trainer-mngr) | |Microservicio desarrollado en javascript para el manejo del Manager de Entrenador y Deportologo | Back |  |
+|13|MISO_BD| [LINK](https://github.com/MISO-4501-2024-G8/MISO_DB) | |Base de datos del proyecto | DB | NA |
 
