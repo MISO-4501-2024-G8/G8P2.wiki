@@ -74,4 +74,4 @@ graph TD;
 |11|sa-ms-py-workout-mngr | [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-py-workout-mngr) | |Microservicio desarrollado en Python para el manejo de Habitos Deportivos, Indicadores, Problemas Fisicos, Objetivos cumplidos, Indicadores de Salud | Back |  |
 |12|sa-ms-js-trainer-mngr| [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-trainer-mngr) | |Microservicio desarrollado en javascript para el manejo del Manager de Entrenador y Deportologo | Back |  |
 |13|MISO_BD| [LINK](https://github.com/MISO-4501-2024-G8/MISO_DB) | |Base de datos del proyecto | DB | NA |
-
+|14|sa-pipeline| [LINK](https://github.com/MISO-4501-2024-G8/sa-pipeline/tree/feature/UpdatePipelines)| | Pipelines del proyecto de integracion y de deploy | Pipeline  | NA |
