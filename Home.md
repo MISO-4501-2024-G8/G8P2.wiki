@@ -75,3 +75,4 @@ graph TD;
 |12|sa-ms-js-trainer-mngr| [LINK](https://github.com/MISO-4501-2024-G8/sa-ms-js-trainer-mngr) | [SONAR LINK](https://sonarcloud.io/summary/overall?id=MISO-4501-2024-G8_sa-ms-js-trainer-mngr)|Microservicio desarrollado en javascript para el manejo del Manager de Entrenador y Deportologo | Back | [URL](http://lb-ms-js-trainer-mngr-616768844.us-east-1.elb.amazonaws.com/health/status) |
 |13|MISO_BD| [LINK](https://github.com/MISO-4501-2024-G8/MISO_DB) | |Base de datos del proyecto | DB | NA |
 |14|sa-pipeline| [LINK](https://github.com/MISO-4501-2024-G8/sa-pipeline/tree/feature/UpdatePipelines)| | Pipelines del proyecto de integracion y de deploy | Pipeline  | NA |
+|15|automation-testingE2E|[LINK](https://github.com/MISO-4501-2024-G8/automation-testingE2E)||Repo de automatizacion E2E | Pruebas Automatizadas | NA |
